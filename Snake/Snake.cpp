@@ -81,6 +81,13 @@ public:
     else
       return;
 
+    for (int i = 0; i < snake.size(); i++) {
+      if (newHead == snake[i]) {
+        gameOver = true;
+        return;
+      }
+    }
+
     snake.insert(snake.begin(), newHead);
 
     if (newHead == food) {

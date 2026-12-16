@@ -27,7 +27,7 @@ public:
           j == 0 || j == WIDTH - 1) {
           cout << "#";
         }
-        else if (i == x && j == y) {
+        else if (i == y && j == x) {
           cout << "O";
         }
         else {

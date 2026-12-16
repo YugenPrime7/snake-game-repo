@@ -11,6 +11,7 @@ const int HEIGHT = 10;
 
 class Game {
 private:
+  bool gameOver;
   vector<pair<int, int>> snake;
   pair<int, int> food;
   int score;
@@ -20,6 +21,7 @@ public:
     snake.push_back({ WIDTH / 2, HEIGHT / 2 });
     food = { 5, 5 };
     score = 0;
+    gameOver = false;
 
     srand(time(0));
   }
